@@ -1,4 +1,8 @@
+# Bootstrap 5 Form Validation Template
 
+Starter HTML + JavaScript example using Bootstrap 5 custom form validation (`.needs-validation` and `.was-validated`):
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -109,3 +113,4 @@
 	 </script>		     
 </body>
 </html>
+```
